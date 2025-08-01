@@ -1,0 +1,19 @@
+.App {
+  padding: 1rem;
+  font-family: sans-serif;
+}
+.weather {
+  margin-top: 1rem;
+}
+.forecast {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+.day {
+  border: 1px solid #ccc;
+  padding: 0.5rem;
+  border-radius: 6px;
+  width: 130px;
+  text-align: center;
+}
