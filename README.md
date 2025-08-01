@@ -1,12 +1,26 @@
 # React + Vite
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+WeatherGlobe
+WeatherGlobe is an interactive web application that visualizes real-time weather conditions across the globe. Built using React, Three.js, and React-Globe.gl, it allows users to explore any region with a 3D globe interface and receive current weather updates based on clicked locations.
 
-Currently, two official plugins are available:
+🔧 Tech Stack
+Frontend: React + Vite
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+3D Globe: react-globe.gl (Three.js)
 
-## Expanding the ESLint configuration
+Weather API: OpenWeatherMap
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Deployment: Netlify
+
+Features
+3D interactive globe with satellite view
+
+Click anywhere on the globe to get local weather
+
+Responsive design for desktop
+
+City, country, and weather info cards
+
+Real-time weather fetching via OpenWeatherMap API
+
+Live Demo: https://weather-global-darshan.netlify.app/
